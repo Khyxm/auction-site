@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-sans antialiased;
+  }
+
+  * {
+    @apply border-zinc-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-white text-zinc-950 px-5 py-2.5 rounded-full text-sm font-medium hover:bg-zinc-200 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply border border-zinc-700 text-zinc-300 px-5 py-2.5 rounded-full text-sm font-medium hover:bg-zinc-800 transition-colors;
+  }
+
+  .card {
+    @apply bg-zinc-900 border border-zinc-800 rounded-2xl;
+  }
+
+  .input {
+    @apply bg-zinc-800 border border-zinc-700 rounded-xl px-4 py-2.5 text-sm text-zinc-100 placeholder-zinc-500 focus:outline-none focus:border-zinc-500 w-full;
+  }
+
+  .tag {
+    @apply text-xs font-medium px-3 py-1 rounded-full border;
+  }
+}
